@@ -9,10 +9,11 @@ namespace Escola
 {
     public class Servico
     {
+
         List<Prova> provas = new List<Prova>();
 
-       List<Relatorio>  relatorios = new List<Relatorio>();
-
+        List<Relatorio> relatorios = new List<Relatorio>();
+   
         public void AdicionarProva(Prova prova)
         { 
           provas.Add(prova);
@@ -21,40 +22,35 @@ namespace Escola
 
         public void CriaRelatorios()
         {
-            var relatorio = new Relatorio();
-
+            var nomesAlunos = provas.Select(prova => prova.Aluno.Nome).ToHashSet();
+            var qtdProvasAluno = 0;
             var totalNotas = 0.0;
             var media = 0.0;
+            var situacao = "";
 
-            foreach (var prova in provas)
+
+            foreach (var aluno in nomesAlunos)
             {
-                switch (prova.Aluno.Nome)
-                {
-                    case "Mailton":
-                        totalNotas += prova.Nota;
-                        relatorio.NomeAluno = prova.Aluno.Nome;
-                        relatorio.TotalNotas = totalNotas;
-                        relatorio.Media = media;
-                        if (media >= 7)
-                        {
-                            relatorio.Situacao = "Aprovado";
-                        }
-                        else if (media >= 5 && media < 7)
-                        {
-                            relatorio.Situacao = "Recuperação";
-                        }
-                        else
-                        {
-                            relatorio.Situacao = "Reprovado";
-                        }
-                        relatorios.Add(relatorio);
-                        break;
+                totalNotas = provas.Where(p => p.Aluno.Nome.Equals(aluno)).Sum(p => p.Nota);
+                qtdProvasAluno = provas.Count(p => p.Aluno.Nome.Equals(aluno));
+                media = totalNotas / qtdProvasAluno;
 
-                }
-                   
+                if (media >= 7.0) situacao = "Aprovado";
+                if (media < 7.0) situacao = "Recuperação";
+                if(media < 5.0) situacao = "Reprovado";
+               
+                relatorios.Add(new Relatorio()
+                {
+                    NomeAluno = aluno,
+                    TotalNotas = totalNotas,
+                    Media = media,
+                    Situacao = situacao
+                });
+
             }
-            
+      
         }
+
         public void ImprimeRelatorios()
         {
            foreach (var relatorio in relatorios)

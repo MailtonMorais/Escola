@@ -11,12 +11,12 @@
       "RelativeMoniker": "D:0:0:{E622B0CF-3243-47B7-8F0D-6DAE0167D3A3}|Escola\\Escola.csproj|solutionrelative:escola\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{E622B0CF-3243-47B7-8F0D-6DAE0167D3A3}|Escola\\Escola.csproj|d:\\curso de c#\\escola\\escola\\model\\aluno.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E622B0CF-3243-47B7-8F0D-6DAE0167D3A3}|Escola\\Escola.csproj|solutionrelative:escola\\model\\aluno.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{E622B0CF-3243-47B7-8F0D-6DAE0167D3A3}|Escola\\Escola.csproj|d:\\curso de c#\\escola\\escola\\model\\relatorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{E622B0CF-3243-47B7-8F0D-6DAE0167D3A3}|Escola\\Escola.csproj|solutionrelative:escola\\model\\relatorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E622B0CF-3243-47B7-8F0D-6DAE0167D3A3}|Escola\\Escola.csproj|d:\\curso de c#\\escola\\escola\\model\\aluno.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E622B0CF-3243-47B7-8F0D-6DAE0167D3A3}|Escola\\Escola.csproj|solutionrelative:escola\\model\\aluno.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{E622B0CF-3243-47B7-8F0D-6DAE0167D3A3}|Escola\\Escola.csproj|d:\\curso de c#\\escola\\escola\\model\\prova.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -34,16 +34,15 @@
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 2,
               "Title": "Relatorio.cs",
               "DocumentMoniker": "D:\\Curso de C#\\Escola\\Escola\\Model\\Relatorio.cs",
               "RelativeDocumentMoniker": "Escola\\Model\\Relatorio.cs",
               "ToolTip": "D:\\Curso de C#\\Escola\\Escola\\Model\\Relatorio.cs",
               "RelativeToolTip": "Escola\\Model\\Relatorio.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAfAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAgAAAARAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-24T03:13:46.234Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-09-24T03:13:46.234Z"
             },
             {
               "$type": "Document",
@@ -53,7 +52,7 @@
               "RelativeDocumentMoniker": "Escola\\Servico.cs",
               "ToolTip": "D:\\Curso de C#\\Escola\\Escola\\Servico.cs",
               "RelativeToolTip": "Escola\\Servico.cs",
-              "ViewState": "AgIAABwAAAAAAAAAAAAawC0AAAAcAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAdAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-09-24T02:34:17.248Z",
               "EditorCaption": ""
@@ -68,21 +67,19 @@
               "RelativeToolTip": "Escola\\Model\\Prova.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-24T01:07:37.741Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-09-24T01:07:37.741Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 3,
               "Title": "Aluno.cs",
               "DocumentMoniker": "D:\\Curso de C#\\Escola\\Escola\\Model\\Aluno.cs",
               "RelativeDocumentMoniker": "Escola\\Model\\Aluno.cs",
               "ToolTip": "D:\\Curso de C#\\Escola\\Escola\\Model\\Aluno.cs",
               "RelativeToolTip": "Escola\\Model\\Aluno.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAHAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-24T01:04:04.868Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-09-24T01:04:04.868Z"
             },
             {
               "$type": "Document",
@@ -92,7 +89,7 @@
               "RelativeDocumentMoniker": "Escola\\Program.cs",
               "ToolTip": "D:\\Curso de C#\\Escola\\Escola\\Program.cs",
               "RelativeToolTip": "Escola\\Program.cs",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAawBoAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAABGAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-09-24T01:01:59.984Z",
               "EditorCaption": ""

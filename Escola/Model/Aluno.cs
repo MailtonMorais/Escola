@@ -13,15 +13,4 @@ namespace Escola.Model
         
     }
 
-
-    //public class ListaDeAlunos
-    //{
-    //    List<Aluno> alunos = new List<Aluno>();
-    //    public void AdicionarAluno(Aluno aluno)
-    //    {
-    //        alunos.Add(aluno);
-    //    }
-    //}
-
-
 }
