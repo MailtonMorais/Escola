@@ -1,0 +1,15 @@
+D:\Curso de C#\Escola\Escola\bin\Debug\net8.0\Escola.exe
+D:\Curso de C#\Escola\Escola\bin\Debug\net8.0\Escola.deps.json
+D:\Curso de C#\Escola\Escola\bin\Debug\net8.0\Escola.runtimeconfig.json
+D:\Curso de C#\Escola\Escola\bin\Debug\net8.0\Escola.dll
+D:\Curso de C#\Escola\Escola\bin\Debug\net8.0\Escola.pdb
+D:\Curso de C#\Escola\Escola\obj\Debug\net8.0\Escola.GeneratedMSBuildEditorConfig.editorconfig
+D:\Curso de C#\Escola\Escola\obj\Debug\net8.0\Escola.AssemblyInfoInputs.cache
+D:\Curso de C#\Escola\Escola\obj\Debug\net8.0\Escola.AssemblyInfo.cs
+D:\Curso de C#\Escola\Escola\obj\Debug\net8.0\Escola.csproj.CoreCompileInputs.cache
+D:\Curso de C#\Escola\Escola\obj\Debug\net8.0\Escola.sourcelink.json
+D:\Curso de C#\Escola\Escola\obj\Debug\net8.0\Escola.dll
+D:\Curso de C#\Escola\Escola\obj\Debug\net8.0\refint\Escola.dll
+D:\Curso de C#\Escola\Escola\obj\Debug\net8.0\Escola.pdb
+D:\Curso de C#\Escola\Escola\obj\Debug\net8.0\Escola.genruntimeconfig.cache
+D:\Curso de C#\Escola\Escola\obj\Debug\net8.0\ref\Escola.dll
